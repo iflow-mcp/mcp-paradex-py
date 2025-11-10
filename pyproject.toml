@@ -1,5 +1,5 @@
 [project]
-name = "mcp-paradex"
+name = "iflow-mcp_mcp-paradex"
 dynamic = ["version"]
 description = "MCP server for Paradex trading platform integration"
 readme = "README.md"
